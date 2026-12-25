@@ -5,7 +5,7 @@
 **Bilişim Sistemleri 4. Sınıf Öğrencisi · Siber Güvenlik & Ağ Güvenliği Odaklı Geliştirici**  
 *Information Systems Senior · Focused on Cybersecurity, Network Security & Practical Tools*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eren%20%C3%87ak%C4%B1r-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eren-%C3%A7akir-969a143a6)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eren%20%C3%87ak%C4%B1r-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erencakir404)
 [![GitHub](https://img.shields.io/badge/GitHub-erencakir404-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/erencakir404)
 
 </div>
