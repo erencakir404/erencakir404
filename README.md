@@ -24,7 +24,7 @@
 
 | Proje | Açıklama | Teknoloji |
 | :--- | :--- | :--- |
-| **[🛡️ Statik IP Çakışma Tespit](https://github.com/erencakir404/Statik-IP-Cakisma-Tespit)** | Kurumsal ağlarda aktif + pasif ham ARP taraması ile kesin IP çakışma tespiti, rastgele MAC ayrımı, güvenli boş IP önerisi, multi-VLAN içe aktarma ve Excel raporlama aracı. *(`v1.0.0` Windows `.exe` + Docker)* | `Python` · `Scapy` · `FastAPI` · `Docker` · `SQLite` |
+| **🛡️ Statik IP Çakışma Tespit** *(Kapalı Kaynak / Özel)* | Kurumsal ağlar için geliştirilen, ticarileştirme potansiyeline sahip IP çakışma tespit ve ağ yönetim çözümü. *(Kaynak kodları ve teknik mimari gizlidir.)* | `Python` · `Network Security` · `Docker` |
 | **[🍲 Bugün de Doyduk](https://github.com/erencakir404/bugun-de-doyduk)** | KYK yurt öğrencileri için bütçe dostu, yurt kurallarına uygun pratik tarif ve tarif paylaşım mobil uygulaması. | `Kotlin` · `Android` · `Firebase` |
 
 ---
